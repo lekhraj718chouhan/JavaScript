@@ -16,4 +16,16 @@ const chai2 = () =>{
     console.log(this);
 }
 
-chai2()
+// chai2()
+
+
+const addTwo = (num1, num2) => {
+    return num1 + num2
+}
+const addTwo1 = (num1, num2) =>  num1 + num2
+const addTwo2 = (num1, num2) =>  (num1 + num2)
+
+const addTwo3 = (num1, num2) =>  ({username: "lekhraj"})
+
+console.log(addTwo3(3,4))
+
